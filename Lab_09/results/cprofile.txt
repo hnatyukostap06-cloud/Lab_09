@@ -1,0 +1,33 @@
+         560085 function calls in 0.264 seconds
+
+   Ordered by: cumulative time
+   List reduced from 47 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.004    0.004    0.264    0.264 profiling.py:18(_catalog_workload)
+        1    0.000    0.000    0.146    0.146 store.py:48(find)
+        2    0.075    0.037    0.146    0.073 store.py:51(<genexpr>)
+   299999    0.071    0.000    0.071    0.000 {method 'casefold' of 'str' objects}
+        1    0.003    0.003    0.047    0.047 store.py:71(sorted_by_price)
+        1    0.032    0.032    0.044    0.044 {built-in method builtins.sorted}
+        4    0.024    0.006    0.044    0.011 {built-in method builtins.sum}
+        1    0.000    0.000    0.028    0.028 store.py:81(inventory_value)
+        1    0.003    0.003    0.019    0.019 store.py:85(category_stats)
+   100001    0.013    0.000    0.013    0.000 store.py:83(<genexpr>)
+   100000    0.012    0.000    0.012    0.000 store.py:76(<lambda>)
+        1    0.000    0.000    0.009    0.009 numeric.py:2290(allclose)
+        1    0.003    0.003    0.009    0.009 numeric.py:2384(isclose)
+        1    0.005    0.005    0.005    0.005 {built-in method numpy.asarray}
+        5    0.000    0.000    0.005    0.001 numeric.py:2476(<genexpr>)
+        3    0.005    0.002    0.005    0.002 {built-in method numpy.asanyarray}
+        1    0.004    0.004    0.004    0.004 analytics.py:33(reprice_python)
+    20001    0.003    0.000    0.003    0.000 store.py:98(<genexpr>)
+    20001    0.002    0.000    0.002    0.000 store.py:97(<genexpr>)
+    20001    0.002    0.000    0.002    0.000 store.py:102(<genexpr>)
+        1    0.001    0.001    0.001    0.001 store.py:44(products)
+        2    0.001    0.000    0.001    0.000 {built-in method builtins.abs}
+        1    0.000    0.000    0.000    0.000 analytics.py:39(reprice_numpy)
+        3    0.000    0.000    0.000    0.000 fromnumeric.py:2548(all)
+        3    0.000    0.000    0.000    0.000 fromnumeric.py:86(_wrapreduction_any_all)
+
+
