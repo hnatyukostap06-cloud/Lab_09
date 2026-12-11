@@ -1,0 +1,33 @@
+         260087 function calls in 0.121 seconds
+
+   Ordered by: cumulative time
+   List reduced from 47 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.004    0.004    0.121    0.121 profiling.py:19(_catalog_workload)
+        4    0.023    0.006    0.043    0.011 {built-in method builtins.sum}
+        1    0.002    0.002    0.035    0.035 store.py:79(sorted_by_price)
+        1    0.025    0.025    0.034    0.034 {built-in method builtins.sorted}
+        1    0.000    0.000    0.028    0.028 store.py:89(inventory_value)
+        1    0.003    0.003    0.019    0.019 store.py:93(category_stats)
+        1    0.000    0.000    0.015    0.015 store.py:54(find)
+        2    0.015    0.008    0.015    0.008 store.py:57(<genexpr>)
+   100001    0.013    0.000    0.013    0.000 store.py:91(<genexpr>)
+   100000    0.009    0.000    0.009    0.000 store.py:84(<lambda>)
+        1    0.000    0.000    0.009    0.009 numeric.py:2290(allclose)
+        1    0.003    0.003    0.008    0.008 numeric.py:2384(isclose)
+        1    0.005    0.005    0.005    0.005 {built-in method numpy.asarray}
+        1    0.004    0.004    0.004    0.004 analytics.py:34(reprice_python)
+        5    0.000    0.000    0.004    0.001 numeric.py:2476(<genexpr>)
+        3    0.004    0.001    0.004    0.001 {built-in method numpy.asanyarray}
+    20001    0.003    0.000    0.003    0.000 store.py:106(<genexpr>)
+    20001    0.002    0.000    0.002    0.000 store.py:105(<genexpr>)
+    20001    0.002    0.000    0.002    0.000 store.py:110(<genexpr>)
+        1    0.001    0.001    0.001    0.001 store.py:50(products)
+        3    0.000    0.000    0.001    0.000 fromnumeric.py:2548(all)
+        3    0.000    0.000    0.001    0.000 fromnumeric.py:86(_wrapreduction_any_all)
+        2    0.000    0.000    0.001    0.000 {method 'all' of 'numpy.generic' objects}
+        2    0.001    0.000    0.001    0.000 {built-in method builtins.abs}
+        1    0.000    0.000    0.000    0.000 analytics.py:40(reprice_numpy)
+
+
